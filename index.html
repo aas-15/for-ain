@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Surprise For You!</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 15px; 
+            box-sizing: border-box;
+        }
+
+        .card {
+            background: white;
+            padding: 20px; 
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 480px; 
+            width: 100%;
+            border: 2px solid #ff85a1;
+            box-sizing: border-box;
+        }
+
+        .friend-photo {
+            width: 100%;            
+            max-width: 420px;       
+            height: auto;           
+            border-radius: 15px;    
+            object-fit: contain;    
+            border: 5px solid #ffb3c6;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            color: #ff477e;
+            margin-bottom: 10px;
+            font-size: 22px; 
+        }
+
+        p {
+            color: #4a4a4a;
+            line-height: 1.6;
+            font-size: 14px; 
+            margin-bottom: 25px;
+            text-align: justify; 
+        }
+
+        /* 🎵 GAYA BAR PLAYER LAGU TEMPATAN */
+        .audio-player {
+            width: 100%;
+            margin-bottom: 25px;
+        }
+
+        /* Susunan 4 Video */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .grid-video {
+            width: 100%;
+            height: 140px;          
+            object-fit: cover;      
+            border-radius: 12px;
+            border: 3px solid #ffb3c6; 
+            box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+            background-color: #000; 
+        }
+
+        .heart {
+            color: #ff477e;
+            font-size: 30px;
+            animation: heartbeat 1.2s infinite;
+            margin-top: 15px;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            20% { transform: scale(1.1); }
+            40% { transform: scale(1); }
+            60% { transform: scale(1.1); }
+            80% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+
+        @media (max-width: 420px) {
+            .video-grid {
+                grid-template-columns: 1fr; 
+            }
+            .grid-video {
+                height: 220px; 
+            }
+            h1 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="photo/ain.jpeg" alt="My Awesome Friend" class="friend-photo">
+        
+        <h1>Cheer up ya bestie! ✨</h1>
+        
+        <p>
+            Hai baby, just wanna make sure you okay. I know everything so heavy right now, i know time is hard. i just hope you strong okay baby.
+            Aku nak kau tau kitaorang akan selalu ada untuk kau okay. don blame yourself too hard and cheer up for him okay. Kau kena kuat untuk dia tau
+            sebab orang kata orang yang sakit ni boleh rasa energy orang yang dia sayang so aku nak kau kuat. aku tau susah but this is the fight Allah susun for you
+            and aku tau kau boleh. Im sorry if i not being such a good friend lately ni but i hope u know aku nak kau kuat not just for you but for him and also for us okay.
+            lepas dia bangun nanti mesti dia nak tengok kau senyum kan cause he loves your smile, we do too. keep going strong ya bestie. We always got your back 💖💖💖
+            oh btw i making this just to make you know how beautiful you are when you happy 😊 cheer up okay baby, i know u can do this 💖💖💖 
+            p/s lagu tu sorry tau ada intro pulak abaikan je kay.
+        </p>
+
+        <audio class="audio-player" controls loop>
+            <source src="music/music1.mpeg" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <div class="video-grid">
+            <video class="grid-video" controls>
+                <source src="video/ain1.mp4" type="video/mp4">
+            </video>
+            <video class="grid-video" controls>
+                <source src="video/ain2.mp4" type="video/mp4">
+            </video>
+            <video class="grid-video" controls>
+                <source src="video/ain3.mp4" type="video/mp4">
+            </video>
+            <video class="grid-video" controls>
+                <source src="video/ain4.mp4" type="video/mp4">
+            </video>
+        </div>
+        
+        <div class="heart">❤️</div>
+    </div>
+
+</body>
+</html>
